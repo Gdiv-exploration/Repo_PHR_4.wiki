@@ -78,10 +78,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
 
-|Problem definitionversion1.1|
 
-
-|Design an attractive   tablet dispenser machine for the user which should be safe and user friendly and should be affordable and should have power backup.|
 
 
 
