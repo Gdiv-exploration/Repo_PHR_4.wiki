@@ -46,4 +46,14 @@ Step 1: Prepare a list of design objectives
 |04|The machine should have a power backup.|
 
 
+1.2 Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+Objectives	Safety	Affordable	 Power backup	User friendly
+E     Safety	*****	1	1	1
+Affordable	0	*****	0	0
+PPower  backup	0	0	*****	0
+User friendly	0	1	1	*****
+
+
+
 
