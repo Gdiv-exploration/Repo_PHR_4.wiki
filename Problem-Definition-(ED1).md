@@ -19,6 +19,7 @@
 |11.|Do you want the machine to display cost and generate the bill?|Establish functions|
 
 
+
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
 |Observation and from Lit. Survey|Requirements|
@@ -28,5 +29,21 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3.Based on the behaviour of other machines!|The machine should be user-friendly which doesn’t harm the user.|
 |4.Based on the size and shape of other machines!|The machine should have a simple shape which could fit within 3*3 metres size.|
 |5.Based on the weight of other machines in market!|The machine should be easy to lift and handle(1.5kg)|
+
+
+
+
+1.1 Identify client’s objectives
+
+Step 1: Prepare a list of design objectives
+
+
+|Sl.No|	Objectives|
+|:----|-----------|
+|01|The machine must be made safe.|
+|02|The machine must be affordable.| 
+|03|The machine should be user friendly.|
+|04|The machine should have a power backup.|
+
 
 
