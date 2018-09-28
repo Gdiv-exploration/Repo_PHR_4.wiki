@@ -11,13 +11,22 @@
 |3.|What is the space you will provide to mount this machine?|Establish client’s objectives|	
 |4.|Do you want the machine to arrange the tablets in alphabetical order?|Establish client’s objectives|	
 |5.|Do you the machine to have power backup?|Establish client’s objectives|	
-|6.|What is the budget for your need?|Establish client’s objectives|	
-Identify constraints
-7.	What is the maximum weight that a   machine can be?	
-8.	What is the maximum time duration you need the machine to work?	
-9.	How much load the machine be able to hold?	
-Establish functions
-10.	Do you need any device in your machine which identifies the expired medicines?	
-11.	Do you want the machine to display cost and generate the bill?	
+|6.|What is the budget for your need?|Identify constraints|	
+|7.|What is the maximum weight that a machine can be?|Identify constraints|	
+|8.|What is the maximum time duration you need the machine to work?|Identify constraints|
+|9.|How much load the machine be able to hold?|Identify constraints|
+|10.|Do you need any device in your machine which identifies the expired medicines?|Establish functions|
+|11.|Do you want the machine to display cost and generate the bill?|Establish functions|
+
+
+Obtain the information through basic survey and customer interaction and arrive at requirements
+
+|Observation and from Lit. Survey|Requirements|
+|:-------------------------------|------------|
+|1.Based on the cost of competing products in the market!|The cost of machine should lie within range of 4000 to 5000 Rs only.|
+|2.Based on the working time of other machines!|The machine should work up to 12 hours continuously.|
+|3.Based on the behaviour of other machines!|The machine should be user-friendly which doesn’t harm the user.|
+|4.Based on the size and shape of other machines!|The machine should have a simple shape which could fit within 3*3 metres size.|
+|5.Based on the weight of other machines in market!|The machine should be easy to lift and handle(1.5kg)|
 
 
