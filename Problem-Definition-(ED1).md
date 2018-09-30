@@ -136,6 +136,24 @@ Design an  attractive   tablet dispenser machine for the user which should be sa
 
 
 
+Problem definition version 1.3
+
+
+
+
+
+
+Design an  attractive   tablet dispenser machine for the user which should be safe and user friendly and should be affordable and should give a power backup. Cost of the machine should not exceed more than 5000 Rs whereas weight of the machine should not exceed more than 12 kg. But the machine should work for 12 hours continuously.  The machine should be able to hold the load up to 1.5 kg. Machine designed should even be able to identify the expired medicines and even should be able to display the cost and generate the bill. 
+
+
+
+
+
+
+
+
+
+
 
 
 
