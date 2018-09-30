@@ -79,7 +79,12 @@ Based on the information gathered through interaction with client, initial surve
 
 
 
+
+
+
 Problem definition version 1.1
+
+
 
 
 
@@ -88,21 +93,44 @@ Design an attractive   tablet dispenser machine for the user which should be saf
 
 
 
+
+
+
 1.3 Identify constraints
+
 
 
 1. Machine’s cost should not exceed above 5000 Rs.
 2. Machine should not weigh more than 12 kg.
-3. Machine should work for 12 hours continuously. 
+3. Machine should work for 12 hours continuously.
+
+ 
 
 
 
 
-Problem definition version 1.2
+Problem definition version 1.2  
+
+
 
 
 
 Design an  attractive   tablet dispenser machine for the user which should be safe and user friendly and should be affordable and should give a power backup. Cost of the machine should not exceed 5000 Rs whereas weight of the machine should not exceed more than 12 kg. But the machine should work for 12 hours continuously.
+
+
+
+
+
+
+1.3 identify functions
+
+
+
+
+1.  The machine should be able to hold the load up to 1.5 kg
+2.  The machine should be able to identify the expired medicines
+3.  The machine should be able to display the cost and generate the bill
+
 
 
 
