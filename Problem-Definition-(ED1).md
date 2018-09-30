@@ -28,7 +28,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |2.Based on the working time of other machines!|The machine should work up to 12 hours continuously.|
 |3.Based on the behaviour of other machines!|The machine should be user-friendly which doesn’t harm the user.|
 |4.Based on the size and shape of other machines!|The machine should have a simple shape which could fit within 3*3 metres size.|
-|5.Based on the weight of other machines in market!|The machine should be easy to lift and handle(1.5kg)|
+|5.Based on the weight of other machines in market!|The machine should be easy to lift and handle(1.5 kg)|
 
 
 
@@ -79,7 +79,7 @@ Based on the information gathered through interaction with client, initial surve
 
 
 
-Problem definition version1.1
+Problem definition version 1.1
 
 
 
@@ -87,12 +87,22 @@ Design an attractive   tablet dispenser machine for the user which should be saf
 
 
 
+
 1.3 Identify constraints
 
 
 1. Machine’s cost should not exceed above 5000 Rs.
-2. Machine should not weigh more than 12kg.
+2. Machine should not weigh more than 12 kg.
 3. Machine should work for 12 hours continuously. 
+
+
+
+
+Problem definition version 1.2
+
+
+
+Design an  attractive   tablet dispenser machine for the user which should be safe and user friendly and should be affordable and should give a power backup. Cost of the machine should not exceed 5000 Rs whereas weight of the machine should not exceed more than 12 kg. But the machine should work for 12 hours continuously.
 
 
 
