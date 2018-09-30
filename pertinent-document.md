@@ -60,7 +60,7 @@ In most of the pharmacies names of the medicines and rack and the place where th
 |2.|Metal plates|Covers the outer body|https://ieonline.microsoft.com/#ieslice|
 |---|---|---|---|
 |3.|Metal rods|For moving mechanism|https://www.youtube.com/watch?v=yNolVB_Tavc|
-|---|---|---|---|
+|---|---|---|--| 
 |4.|D.C motor|To rotation movements|https://www.indiamart.com/skelectriccompany/single-phase-d-c-motor.ht|
 |---|---|---|---|
 |5.|Connectors and cables |Connecting and electrical supply|
