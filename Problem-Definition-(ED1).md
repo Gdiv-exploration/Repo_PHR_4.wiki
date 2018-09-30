@@ -58,12 +58,12 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 
 
-|## Objectives|## Safety|## Affordable|## Power backup|## User friendly|
+|Objectives|Safety|Affordable|Power backup|User friendly|
 |:---------|------|----------|------------|-------------|
-|## Safety|*****|1|1|1|
-|## Affordable|0|*****|0|0|
-|## Power  backup|0|0|*****|0|
-|## User friendly|0|1|1|*****|
+|Safety|*****|1|1|1|
+|Affordable|0|*****|0|0|
+|Power  backup|0|0|*****|0|
+|User friendly|0|1|1|*****|
 
 
 Rank the objectives in order of decreasing value of importance and the list is  
@@ -76,6 +76,27 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+
+
+Problem definition version1.1
+
+
+
+Design an attractive   tablet dispenser machine for the user which should be safe and user friendly and should be affordable and should have power backup
+
+
+
+1.3 Identify constraints
+
+
+1. Machine’s cost should not exceed above 5000 Rs.
+2. Machine should not weigh more than 12kg.
+3. Machine should work for 12 hours continuously. 
+
+
+
+
 
 
 
