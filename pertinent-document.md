@@ -20,11 +20,8 @@ FAMA drawers are the ideal solution for fast access to packages, with good visib
 
 ## 2.CONSIS robot
 
-![CONSIS robot]((https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjjgJu_593dAhUGpY8KHU4MBN8QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DcieNyKSAig8&psig=AOvVaw34AAQGbILs56-G0YcWB5xw&ust=1538227862999676))
 
-
-
-
+![](https://user-images.githubusercontent.com/42873383/46494952-c3e02700-c831-11e8-8523-b341a9e0d10d.png)
 
 
 
