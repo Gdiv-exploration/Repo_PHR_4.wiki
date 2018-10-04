@@ -52,11 +52,11 @@ In most of the pharmacies names of the medicines and rack and the place where th
 Pharmacy robot project done by Sudan university of technology -electronics department 
 
 
-OBSERVATIONS
-1.India lacks education compared to other countries, also financially backward to adopt these technologies in pharmacies.   
-2.Robots are not affordable by local pharmacies.
-3.Proper guidance should be given to pharmacists to use robots.
-4.Dovoloped countries like USA, Australia has already adapted these technologies.
+* OBSERVATIONS
+* 1.India lacks education compared to other countries, also financially backward to adopt these technologies in pharmacies.   
+* 2.Robots are not affordable by local pharmacies.
+* 3.Proper guidance should be given to pharmacists to use robots.
+* 4.Dovoloped countries like USA, Australia has already adapted these technologies.
                                                        
 
   
