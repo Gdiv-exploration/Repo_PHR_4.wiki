@@ -36,7 +36,7 @@ CONSIS Automatic Tablet Packagers are designed for fitting unit-dose or multi-do
 ## 3.Computer based
 
 
-
+![](https://user-images.githubusercontent.com/42873383/46495132-39e48e00-c832-11e8-9ed8-e89d6e31d0ae.png)
 
 
 
