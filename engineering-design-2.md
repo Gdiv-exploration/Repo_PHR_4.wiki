@@ -88,3 +88,23 @@ retorning
 |2.movement|on the fixed track|chain machanism|through handle fixed space|on wheels|
 |3.detection|number system|bare codr reader|QR scaner|Light scaner|
 |4.medicine fetching|Robotic arm|fama drawer|electromagnete|Hook system|
+
+|objective|weightage|
+|---|---|
+|safety|9|
+|user friendly|8|
+|protability|7|
+|use of standard parts|5|
+|cost|6|
+
+PUGH chart
+|objectives|design1|design2|design3|design4|
+|---|---|---|---|---|
+|Safety|-|datum|-|-|
+|user friendly|--|datum|+|--|
+|Portability|+|datum|--|+|
+|use of standard parts|++|datum|-|++|
+|cost|-|datum|+|--|
+|+score|17|0|14|17|
+|-score|-31|0|-28|-37|
+|total|-14|0|-14|-20|
