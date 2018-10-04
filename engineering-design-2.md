@@ -79,6 +79,8 @@ retorning
 
 2.3 Write the glass box reprenta of the system in terms of functional blocks
 
+![](https://user-images.githubusercontent.com/42873383/46494237-06a0ff80-c830-11e8-80dc-e182f943cdc7.png)
+
 
 
 
