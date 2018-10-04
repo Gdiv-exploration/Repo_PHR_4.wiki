@@ -47,6 +47,9 @@ CONSIS Automatic Tablet Packagers are designed for fitting unit-dose or multi-do
 
 
 In most of the pharmacies names of the medicines and rack and the place where the medicine is kept is fed in the computer system. As soon as the customer arrives and gives the prescription, the pharmacist enters the details in the system. It displays the place and rack and pharmacist easily identify and bring the medicine to customer.
+
+![](https://user-images.githubusercontent.com/42873383/46495315-b6776c80-c832-11e8-8ad9-eec67abd0a25.png)
+Pharmacy robot project done by Sudan university of technology -electronics department 
   
 
 
