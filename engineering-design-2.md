@@ -106,3 +106,25 @@ retorning
 
 ![whatsapp image 2018-09-30 at 2 43 05 pm](https://user-images.githubusercontent.com/42698528/46255875-76c22500-c4c0-11e8-9b7c-9f87270ddd63.jpeg)
 
+
+|objective|weightage|
+|---|---|
+|safety|9|
+|user friendly|8|
+|protability|7|
+|use of standard parts|5|
+|cost|6|
+
+Pugh chart
+
+|objectives|design1|design2|design3|design4|
+|---|---|---|---|---|
+|safety|-|datum|-|-|
+|user friendly|--|datum|+|--|
+|protability|+|datum|--|+|
+|use of standard parts|++|datum|-|++|
+|cost|-|datum|+|--|
+|+score|17|0|14|17|
+|-score|-31|0|-28|-37|
+|total|-14|0|-14|-20|
+
