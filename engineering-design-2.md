@@ -11,6 +11,8 @@ list of idenified functions
 
 4.retorning the medicine
 
+![](https://user-images.githubusercontent.com/42873383/46523355-173e8d80-c8a3-11e8-89a9-95f55c6ae3e6.png)
+
 
 
 
