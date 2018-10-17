@@ -15,7 +15,7 @@ list of idenified functions
 
 3.medicine fetching 
 
-4.retorning the medicine
+4.returning the medicine
 
 ![](https://user-images.githubusercontent.com/42873383/46523355-173e8d80-c8a3-11e8-89a9-95f55c6ae3e6.png)
 
@@ -34,49 +34,49 @@ list of idenified functions
 
 
 
-list the assoiated with each of the functions as indicated in use diagrams
+list the associated with each of the functions as indicated in use diagrams
 ![](https://user-images.githubusercontent.com/42873383/46491945-d3f40880-c829-11e8-9393-6a86d364682f.png)
 
 
-section of medicine
+selection of medicine
 
 |function1|
 |---|
-|1.pharmaist select medicine|
+|1.pharmacist select medicine|
 |2.reading the option|
 
 validation
 
 |function2|
 |----|
-|1.varification of input|
-|2.disply of verification result|
+|1.verification of input|
+|2.display of verification result|
 
 medicine fetching
 
 |function3|
 |---|
 |1.detection of rack |
-|2.moves on the rack|
-|3.cllecting the box |
-|4.dispesning |
+|2.moves towards on the rack|
+|3.collecting the box |
+|4.dispensing |
 
-retorning 
+returning 
 
 |function|
 |--|
-|1.retorn medicine box |
-|2.macine replaces the box|
+|1.return medicine box |
+|2.machine replaces the box|
 
-2.2list of inputs of the system and reprent black box model
+2.2 list of inputs of the system and represent black box model
 
 
 
 |INPUTS|OUTPUTS|
 |---|---|
-|elrctricity|1.medicine|
+|electricity|1.medicine|
 |data|mechanical energy|
-|     |disply|
+|     |display|
 
 
 |power electricity|
@@ -85,7 +85,7 @@ retorning
 
 
 
-2.3 Write the glass box reprenta of the system in terms of functional blocks
+2.3 Write the glass box representation of the system in terms of functional blocks
 
 ![](https://user-images.githubusercontent.com/42873383/46494237-06a0ff80-c830-11e8-80dc-e182f943cdc7.png)
 
@@ -96,9 +96,9 @@ retorning
 |function|Mean1|Mean2|mean3|mean4|
 |--|--|--|--|--|
 |1.selection|key board|voice command|system|touch screen|
-|2.movement|on the fixed track|chain machanism|through handle fixed space|on wheels|
-|3.detection|number system|bare codr reader|QR scaner|Light scaner|
-|4.medicine fetching|Robotic arm|fama drawer|electromagnete|Hook system|
+|2.movement|on the fixed track|chain mechanism|through handle fixed space|on wheels|
+|3.detection|number system|bare code reader|QR scanner|Light scanner|
+|4.medicine fetching|Robotic arm|fama drawer|electromagnet|Hook system|
 
 ## Concept 1
 
@@ -117,21 +117,21 @@ retorning
 ![whatsapp image 2018-09-30 at 2 43 05 pm](https://user-images.githubusercontent.com/42698528/46255875-76c22500-c4c0-11e8-9b7c-9f87270ddd63.jpeg)
 
 
-|objective|weightage|
+|objective|weight age|
 |---|---|
 |safety|9|
 |user friendly|8|
-|protability|7|
+|probability|7|
 |use of standard parts|5|
 |cost|6|
 
 Pugh chart
 
-|objectives|design1|design2|design3|design4|
+|objectives|design 1|design 2|design 3|design 4|
 |---|---|---|---|---|
 |safety|-|datum|-|-|
 |user friendly|--|datum|+|--|
-|protability|+|datum|--|+|
+|probability|+|datum|--|+|
 |use of standard parts|++|datum|-|++|
 |cost|-|datum|+|--|
 |+score|17|0|14|17|
