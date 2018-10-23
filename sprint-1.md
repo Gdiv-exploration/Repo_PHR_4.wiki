@@ -7,3 +7,4 @@
 |arduino USB cable|1|60|
 |cables|15|50|
 |arduino mega 2560|1| |
+|acraulic sheet|1|290|
