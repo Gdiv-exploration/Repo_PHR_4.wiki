@@ -4,10 +4,10 @@
 
 
 
-### phase2:
+### phase 2:
 
 
-list of idenified functions
+list of identified functions
 
 1.selection of medicine 
 
@@ -40,21 +40,21 @@ list the associated with each of the functions as indicated in use diagrams
 
 selection of medicine
 
-|function1|
+|function 1|
 |---|
 |1.pharmacist select medicine|
 |2.reading the option|
 
 validation
 
-|function2|
+|function 2|
 |----|
 |1.verification of input|
 |2.display of verification result|
 
 medicine fetching
 
-|function3|
+|function 3|
 |---|
 |1.detection of rack |
 |2.moves towards on the rack|
