@@ -15,7 +15,7 @@
 |7.|What is the maximum weight that a machine can be?|Identify constraints|	
 |8.|What is the maximum time duration you need the machine to work?|Identify constraints|
 |9.|How much load the machine be able to hold?|Identify constraints|
-|10.|Do you need any device in your machine which identifies the expired medicines?|Establish functions|
+|10.|Do you want the machine ?|Establish functions|
 |11.|Do you want the machine to display cost and generate the bill?|Establish functions|
 
 
