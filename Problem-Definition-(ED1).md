@@ -15,7 +15,7 @@
 |7.|What is the maximum weight that a machine can be?|Identify constraints|	
 |8.|What is the maximum time duration you need the machine to work?|Identify constraints|
 |9.|How much load the machine be able to hold?|Identify constraints|
-|10.|Do you want the machine ?|Establish functions|
+|10.|Do you want the machine to hold and drop medicines directly to the pharmacist's table?|Establish functions|
 |11.|Do you want the machine to display cost and generate the bill?|Establish functions|
 
 
@@ -127,8 +127,8 @@ Design an  attractive   tablet dispenser machine for the user which should be sa
 
 
 
-1.  The machine should be able to hold the load up to 1.5 kg
-2.  The machine should be able to identify the expired medicines
+1.  The machine should be able to hold the load up to 6 gms
+2.  The machine should be able to pick and drop medicines from rack 
 3.  The machine should be able to display the cost and generate the bill
 
 
