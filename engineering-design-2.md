@@ -11,11 +11,9 @@ list of identified functions
 
 1.selection of medicine 
 
-2.validation
+2.medicine fetching 
 
-3.medicine fetching 
-
-4.returning the medicine
+3.returning the medicine
 
 ![](https://user-images.githubusercontent.com/42873383/46523355-173e8d80-c8a3-11e8-89a9-95f55c6ae3e6.png)
 
@@ -56,16 +54,15 @@ medicine fetching
 
 |function 3|
 |---|
-|1.detection of rack |
-|2.moves towards on the rack|
-|3.collecting the box |
-|4.dispensing |
+|1.moves towards on the rack|
+|2.collecting the box |
+|3.dispensing |
 
 returning 
 
 |function|
 |--|
-|1.return medicine box |
+|1.return medicine rack|
 |2.machine replaces the box|
 
 2.2 list of inputs of the system and represent black box model
