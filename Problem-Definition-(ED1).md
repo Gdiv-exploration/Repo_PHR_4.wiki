@@ -129,7 +129,7 @@ Design an  attractive   tablet dispenser machine for the user which should be sa
 
 1.  The machine should be able to hold the load up to 6 gms
 2.  The machine should be able to pick and drop medicines from rack 
-3.  The machine should be able to display the cost and generate the bill
+3.  It should place back the medicine to the rack
 
 
 
