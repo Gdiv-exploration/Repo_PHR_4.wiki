@@ -8,7 +8,7 @@ movement
 
 In this sprint we have built the framework and also made the movement so that our project should move and should be able to place the motors and other connection. we have also took into the consideration about the center of gravity so that the project should be stable. this sprint helps us in the next sprint for all other remaining working function of our project.
 
-3.
+
  
 ## Bill of materials
 
