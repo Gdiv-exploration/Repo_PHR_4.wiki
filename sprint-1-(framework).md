@@ -20,9 +20,10 @@ In this sprint we have built the framework and also made the movement so that ou
 
 |Materials|quantity|cost|
 |---|---|---|
-|servo mortar|4|600|
+|servo motor|2|300|
+|DC motor|3|900|
 |bread board|1|80|
-|arduino USB cable|1|60|
-|cables|15|50|
-|arduino mega 2560|1| |
-|acraulic sheet|1|290|
+|jumper wires|30|60|
+|arduino mega 2560 + arduino cable|1|1200 |
+|relay|3|480|
+|bluetooth module|1|350|
