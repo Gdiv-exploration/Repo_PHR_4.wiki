@@ -10,6 +10,8 @@ In this sprint we have built the framework and also made the movement so that ou
 
 
 ![img-20181117-wa0110](https://user-images.githubusercontent.com/42716940/49537740-c1f91980-f8ef-11e8-9844-c1b34358c2ef.jpg)
+![img-20181115-wa0005](https://user-images.githubusercontent.com/42716940/49538084-9f1b3500-f8f0-11e8-9665-a89ac6d35d19.jpg)
+![img-20181115-wa0004](https://user-images.githubusercontent.com/42716940/49538175-cf62d380-f8f0-11e8-830c-5017b7ed682b.jpg)
 
 
 
