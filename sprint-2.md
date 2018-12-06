@@ -1,2 +1,1 @@
-  # sprint 2
-###  In this sprint we have used 8mm stud of length 18 cm,aluminium clamp of 22 cm length and 16mm nylon rod of 5 cm length.As the stud rotates clockwise the plate moves upward while it is anti clock wise it is vise versa.it is used to move the holder to upper rack and down rack.
+In this sprint we have used 8mm stud of length 18 cm,aluminium clamp of 22 cm length and 16mm nylon rod of 5 cm length.As the stud rotates clockwise the plate moves upward while it is anti clock wise it is vise versa.it is used to move the holder to upper rack and down rack.
